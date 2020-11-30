@@ -4,6 +4,8 @@ Required:
 - discord account with verified email address.
 - node.js (https://nodejs.org/en/)
 
+Steps:
+
 1. Go to https://discord.com/developers/applications and sign in.
 2. Select **applications** and click **new application**. Name it and click **create**.
 3. Go to **BOT** and click **add bot**. Now copy the token (below username).
