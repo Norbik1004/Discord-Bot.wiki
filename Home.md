@@ -12,9 +12,11 @@ Steps:
 4. Go to your console/terminal and execute `mkdir discord-bot`
 5. Move into the project folder you just created with `cd discord-bot`
 6. Next, execute `nano config.json` and add the following code:
-`{
-    "BOT_TOKEN": "YOUR BOT TOKEN"
-}`
+`{`
+   
+` "BOT_TOKEN": "YOUR BOT TOKEN"`
+
+`}`
 Then save and exit the file.
 7. Do `npm init` and use enter to skip the questions (You can answer if you want)
 8. Next use: `npm install discord.js`
